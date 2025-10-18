@@ -1,0 +1,25 @@
+{
+    "name": "Travis Evans",
+    "age": 86,
+    "address": {
+        "street": "Steven Passage",
+        "city": "Gillville",
+        "state": "Nebraska",
+        "zip": "63060"
+    },
+    "contact": {
+        "phone": "384.749.2912x806",
+        "servicePhone": "800688689"
+    },
+    "birthday": "1939-12-01",
+    "ip": "138.156.212.49",
+    "foo": "bar",
+    "profile": {
+        "about": "House better yet town again. Across until really design relate on heart.\nChoice identify decision himself foot design science. Son amount movie will drug newspaper. Go improve address want nor.",
+        "bio": "Already identify head into develop. Plant believe cup professional.\nOff mind event energy policy. Position at inside area argue. Art student it measure perhaps."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
