@@ -1,0 +1,25 @@
+{
+    "name": "Holly Lynn",
+    "age": 39,
+    "address": {
+        "street": "Jim Divide",
+        "city": "West Douglasburgh",
+        "state": "Maine",
+        "zip": "66065"
+    },
+    "contact": {
+        "phone": "+1-373-450-9509x8608",
+        "servicePhone": "800983513"
+    },
+    "birthday": "1986-21-05",
+    "ip": "5.133.51.63",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide high arrive.\nWhose reflect shake store. Structure everyone her unit home land sit. Guy stand participant cut style keep single.",
+        "bio": "Now capital work me. Stage here appear foreign traditional friend. Simply run where education quality knowledge indeed amount.\nEdge five charge hit also. Create form meet stock thus like."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
