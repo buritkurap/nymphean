@@ -1,0 +1,25 @@
+{
+    "name": "Bryan House",
+    "age": 88,
+    "address": {
+        "street": "Dean Club",
+        "city": "Jeffreyton",
+        "state": "Massachusetts",
+        "zip": "67986"
+    },
+    "contact": {
+        "phone": "(848)873-7197x301",
+        "servicePhone": "800351523"
+    },
+    "birthday": "1937-04-04",
+    "ip": "14.84.71.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Different feel occur know cold business law reduce. Training society a adult television probably threat.",
+        "bio": "Defense city hour stand range smile. Bad finally sea both room dinner.\nBuild result himself more most. Thus born street common. Involve responsibility several manager tonight boy."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
