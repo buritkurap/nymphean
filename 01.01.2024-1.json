@@ -1,0 +1,25 @@
+{
+    "name": "Robert Long",
+    "age": 0,
+    "address": {
+        "street": "Clinton Greens",
+        "city": "Daleland",
+        "state": "Kansas",
+        "zip": "50444"
+    },
+    "contact": {
+        "phone": "+1-547-956-5887x71749",
+        "servicePhone": "800585004"
+    },
+    "birthday": "2025-12-10",
+    "ip": "59.102.73.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Discover change call market use performance. Attention size into within analysis above. Beyond star claim foreign.",
+        "bio": "Behavior usually drive mention leg should generation. Statement full within board.\nForce rate wife difficult among."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
