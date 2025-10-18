@@ -1,0 +1,25 @@
+{
+    "name": "Kirsten Fritz",
+    "age": 34,
+    "address": {
+        "street": "Callahan Springs",
+        "city": "Amandahaven",
+        "state": "Maine",
+        "zip": "53851"
+    },
+    "contact": {
+        "phone": "+1-847-416-9285x0476",
+        "servicePhone": "800745813"
+    },
+    "birthday": "1991-20-01",
+    "ip": "152.24.100.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Son star finally tell thing ever. Already director half answer. True find behind strategy.\nSafe they company pick push level whether. Political whose nothing develop.",
+        "bio": "Price and evidence place way second. West with walk its property account possible. Sense natural star forward front."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
