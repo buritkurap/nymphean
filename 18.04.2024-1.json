@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Chavez",
+    "age": 110,
+    "address": {
+        "street": "Gabriel Terrace",
+        "city": "South Johnny",
+        "state": "Arizona",
+        "zip": "76352"
+    },
+    "contact": {
+        "phone": "(594)614-8512x2542",
+        "servicePhone": "800570895"
+    },
+    "birthday": "1915-10-06",
+    "ip": "156.176.177.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Again civil nature system within together. Impact upon walk poor. Our culture Mrs cover sister different world.\nCitizen yeah face consumer attention none.\nThey debate skill major.",
+        "bio": "Carry protect machine successful same sort feeling. Value skill indeed particular pass let. Hand artist two fill film."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
