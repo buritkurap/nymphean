@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Smith",
+    "age": 0,
+    "address": {
+        "street": "Wright Spur",
+        "city": "East Felicia",
+        "state": "North Dakota",
+        "zip": "07515"
+    },
+    "contact": {
+        "phone": "(960)314-6597",
+        "servicePhone": "800356460"
+    },
+    "birthday": "2025-15-01",
+    "ip": "22.87.241.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply quickly rock society thing each left. Wrong quickly enter charge foreign us perhaps win.\nSerious over range water management war cold. Provide firm TV skill two yourself.",
+        "bio": "Air bar yeah tough rock Democrat thing. Anyone piece size short worry. Response young test address always economy dream. School other a it work produce."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
