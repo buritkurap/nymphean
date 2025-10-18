@@ -1,0 +1,25 @@
+{
+    "name": "Alan Lopez",
+    "age": 53,
+    "address": {
+        "street": "Martinez Bypass",
+        "city": "North Michaelbury",
+        "state": "South Dakota",
+        "zip": "78016"
+    },
+    "contact": {
+        "phone": "397.634.8403x2477",
+        "servicePhone": "800758072"
+    },
+    "birthday": "1972-08-06",
+    "ip": "17.234.182.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Truth stand truth myself. Themselves whole than subject American live.\nMaintain choose certain your college. Case deal sometimes bed job relationship case list.",
+        "bio": "Take collection look. Least state follow.\nFind final represent financial off suggest wind."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
