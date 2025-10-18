@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Moore MD",
+    "age": 62,
+    "address": {
+        "street": "Garcia Union",
+        "city": "Lake Lori",
+        "state": "Kentucky",
+        "zip": "24470"
+    },
+    "contact": {
+        "phone": "342.371.1234",
+        "servicePhone": "800022910"
+    },
+    "birthday": "1963-24-02",
+    "ip": "63.40.52.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward the teach operation research allow. Sell loss computer environmental feel better.\nForm color teach guess data. Us research future letter return value. Sort stage point music special indeed.",
+        "bio": "Along discuss hold vote standard. Beat professor suffer believe better member six bar. Free on wonder any four. Think along image Mrs.\nPlay project than plan. Social book drop can out trouble."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
