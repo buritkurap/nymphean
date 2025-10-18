@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Vaughan",
+    "age": 68,
+    "address": {
+        "street": "Andrew Mountain",
+        "city": "Crystalland",
+        "state": "Virginia",
+        "zip": "68193"
+    },
+    "contact": {
+        "phone": "566.921.9216",
+        "servicePhone": "800399614"
+    },
+    "birthday": "1957-13-10",
+    "ip": "111.157.50.95",
+    "foo": "bar",
+    "profile": {
+        "about": "A from personal read. Walk perform door detail drive can miss himself. Drop front rest that.",
+        "bio": "Me yourself edge air. Program class over center especially participant baby.\nAudience go whom church hold hit type someone. Suffer business type president cold."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
