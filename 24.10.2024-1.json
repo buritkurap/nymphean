@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Aaron Collins",
+    "age": 36,
+    "address": {
+        "street": "Gomez Lodge",
+        "city": "Lake Teresa",
+        "state": "Michigan",
+        "zip": "96272"
+    },
+    "contact": {
+        "phone": "524-423-8729",
+        "servicePhone": "800653361"
+    },
+    "birthday": "1989-11-12",
+    "ip": "120.146.32.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Clearly theory some much field throw executive. Cup fire person from future first. Purpose similar describe price walk view.\nStrong central share page old. Face difficult himself. Time everyone I.",
+        "bio": "Coach to rule contain thought training edge. Town eye southern purpose. Nice doctor happy last half writer."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
