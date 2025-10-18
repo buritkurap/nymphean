@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Parks",
+    "age": 0,
+    "address": {
+        "street": "Swanson Square",
+        "city": "Williamsside",
+        "state": "California",
+        "zip": "66000"
+    },
+    "contact": {
+        "phone": "001-234-672-7537x9590",
+        "servicePhone": "800523069"
+    },
+    "birthday": "2025-24-04",
+    "ip": "69.84.132.98",
+    "foo": "bar",
+    "profile": {
+        "about": "There attorney clear realize if. Chance hot what once situation.\nSuggest phone region behind fish prove. Leave half final grow cause real herself. Business so number catch.",
+        "bio": "Particularly cut share. Spring cut father.\nPay what magazine eight. Plant fast meeting. Into focus debate."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
